@@ -11,4 +11,4 @@ Oasis Infobyte Data Analytics Internship (OIBSIP) — Self-paced projects using 
 - 
 - ## Task 3 – Data Cleaning:** [Task3_Data_Cleaning.ipynb](./Task3_Data_Cleaning.ipynb) – Cleaned `sales_data.csv` (50,000 rows) by filling missing `customer_id` (1,844 → `"Unknown"`) and `discount` (2,583 → `0.0`), converting `date` to `datetime`, checking outliers with IQR (kept 2,536 valid 30% discounts), and flagging 200 unknown store records (`S999`) in a new `unknown_store` column. Exported as `sales_data_clean.csv`.
 
-
+- **Task 4 – Play Store Analysis:** [Task4_PlayStore_Analysis.ipynb](./Task4_PlayStore_Analysis.ipynb) – Cleaned and analyzed Google Play Store app data by removing 483 exact duplicates, filtering out invalid rows (`Installs == "Free"`), deduplicating by `App` (keeping highest `Reviews` → 9,659 unique apps), and preserving missing `Rating` and `Size_MB` values. Includes category counts, average ratings, rating distribution, and sentiment analysis.
